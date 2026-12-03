@@ -11,54 +11,46 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Mathematics (Candidate of Sciences in Physics and Mathematics), St. Petersburg Department of Steklov Mathematical Institute of the Russian Academy of Sciences (PDMI RAS), 2019–2022
+  * Laboratory of Mathematical Problems of Geophysics
+  * Thesis: *The algebra of eikonals of a metric graph* (2022)
+* M.Sc. in Mathematical Physics, St Petersburg University, 2017–2019
+  * Department of Mathematics and Mathematical Physics, Faculty of Physics
+* B.Sc. in Mathematical Physics, St Petersburg University, 2013–2017
+  * Department of Mathematics and Mathematical Physics, Faculty of Physics
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* April 2026 – present: Postdoctoral Researcher
+  * Technion – Israel Institute of Technology, Faculty of Civil & Environmental Engineering, Haifa
+  * Group of Boris Katsnelson
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* October 2023 – March 2026: Postdoctoral Researcher
+  * University of Haifa, The Leon H. Charney School of Marine Sciences, Haifa
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+* December 2020 – December 2022: Research Associate
+  * Leonhard Euler International Mathematical Institute in Saint Petersburg, Russian Academy of Sciences
+
+* October 2019 – September 2022: Ph.D. Student
+  * St. Petersburg Department of Steklov Mathematical Institute (PDMI RAS)
+
+Awards and scholarships
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* 2021: St. Petersburg postgraduate support competition, Leonhard Euler International Mathematical Institute
+* 2020: Young Russian Mathematics scholarship
+* 2017: Ladyzhenskaya scholarship for young mathematicians of St. Petersburg
+
+Skills and expertise
+======
+* Inverse problems and the boundary control method
+* Wave propagation and underwater (shallow-water) acoustics
+* Operator algebras and operator theory
+* Spectral theory
+* Partial differential equations
+* Metric graphs
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
