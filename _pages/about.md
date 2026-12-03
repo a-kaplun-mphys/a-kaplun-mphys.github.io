@@ -9,13 +9,16 @@ redirect_from:
 
 I am a postdoctoral researcher in the Faculty of Civil & Environmental Engineering at the [Technion – Israel Institute of Technology](https://www.technion.ac.il/), working in Dan Liberzon's [T-SAIL lab](https://t-sail.net.technion.ac.il/) (Technion Sea-Atmosphere Interactions Research Laboratory). There I work on the development of a Marine Visual Simulator with Assoc. Prof. D. Liberzon, and on compressible flows and acoustic-gravity wave coupling with Dr. R. Stuhlmeier.
 
-My background is in mathematical physics: I study wave propagation, asymptotic methods, inverse problems and the operator-algebraic structures that describe them. Before the Technion, I worked on asymptotic methods in underwater acoustics with Prof. B. Katsnelson at the University of Haifa.
+Before the Technion, I worked on asymptotic methods in underwater acoustics with Prof. B. Katsnelson at the University of Haifa and on inverse problems on metric graphs with Dr. M.I. Belishev in St. Petersburg University and St. Petersburg Department of Steklov Mathematical Institute (PDMI RAS).
+
+My background is in mathematical physics: I study wave propagation theory in its different aspects - asymptotic methods, Hamiltonian dynamics, pseudo-differential operators, inverse problems and the operator-algebraic structures that describe them. 
 
 Research interests
 ======
-* **Shallow-water acoustics.** Pulse propagation in horizontally inhomogeneous waveguides, horizontal refraction, and the space-time development of the "vertical modes and horizontal rays" method, including pseudodifferential-operator models of non-ideal waveguides.
-* **Inverse problems on metric graphs.** The C\*-algebra of eikonals of a metric graph, its canonical forms, and how the graph's geometry can be recovered from boundary dynamical data.
-* **Sea-atmosphere interaction.** Compressible flows and the coupling of acoustic and gravity waves.
+* **Wave propagation theory.** Wave propagation in different media, asymptotic methods and their numerical implementations.
+* **Hamiltonian dynamical systems.** Hamiltonian systems and their applications in complex wave propagation.
+* **Shallow-water acoustics.** Pulse propagation in horizontally inhomogeneous waveguides with horizontal refraction and frequency dispersion effects.
+* **Operator algebras and their applications to inverse problems.** The C\*-algebra of eikonals of a metric graph and its representations in relation to inverse problems on metric (quantum) graphs.
 * **Operator theory and spectral theory** as tools for all of the above.
 
 Background
