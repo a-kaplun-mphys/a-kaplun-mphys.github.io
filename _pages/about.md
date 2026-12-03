@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher in the Faculty of Civil & Environmental Engineering at the [Technion – Israel Institute of Technology](https://www.technion.ac.il/), working in Boris Katsnelson's group. My background is in mathematical physics: I study wave propagation, inverse problems and the operator-algebraic structures that describe them.
+I am a postdoctoral researcher in the Faculty of Civil & Environmental Engineering at the [Technion – Israel Institute of Technology](https://www.technion.ac.il/), working in Dan Liberzon's [T-SAIL lab](https://t-sail.net.technion.ac.il/). My background is in mathematical physics: I study wave propagation, inverse problems and the operator-algebraic structures that describe them.
 
 Research interests
 ======
