@@ -11,3 +11,5 @@ citation: 'Kaplun, A. V. (2024). &quot;Canonical representation of the eikonal a
 ---
 
 For a three-ray star with pairwise different edge lengths, every step reducing the eikonal algebra to canonical form is worked out, and the spectrum of the algebra is endowed with a graph structure.
+
+Russian original: А. В. Каплун, «Каноническое представление алгебры эйконалов трехлучевого графа», <i>Зап. научн. сем. ПОМИ</i>, 506 (2021), 57–78.

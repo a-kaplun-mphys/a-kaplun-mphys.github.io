@@ -11,3 +11,5 @@ citation: 'Belishev, M. I., & Kaplun, A. V. (2018). &quot;Eikonal algebra on a g
 ---
 
 Introduces the eikonal algebra of a metric graph, determined by trajectories and reachable sets of a boundary-controlled dynamical system, and studies it for graphs of simple structure.
+
+Preprint: [arXiv:2003.08206](https://arxiv.org/abs/2003.08206)

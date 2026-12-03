@@ -13,3 +13,5 @@ citation: 'Belishev, M. I., & Kaplun, A. V. (2026). &quot;Canonical forms of met
 For an arbitrary connected locally compact metric graph, two canonical block forms of the eikonal algebra (algebraic and geometric) are described and related to the geometry of the graph.
 
 Preprint: [arXiv:2210.13246](https://arxiv.org/abs/2210.13246)
+
+Russian original: М. И. Белишев, А. В. Каплун, «Канонические формы алгебры эйконалов метрического графа и его геометрия», <i>Зап. научн. сем. ПОМИ</i>, 519 (2022), 35–66.
