@@ -34,7 +34,7 @@
       {% endif %}
     </h3>
     {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{post.type}} at {{ post.venue }},  {{post.location}}</p>{% endif %}
+    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{post.type}} at {% if post.venue_url %}<a href="{{ post.venue_url }}">{{ post.venue }}</a>{% else %}{{ post.venue }}{% endif %}, {{post.location}}{% if post.video_url %} &middot; <a href="{{ post.video_url }}"><i class="fas fa-video" aria-hidden="true"></i> Video</a>{% endif %}</p>{% endif %}
     </li>
   </article>
 </div>

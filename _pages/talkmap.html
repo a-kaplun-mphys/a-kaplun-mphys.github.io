@@ -5,5 +5,7 @@ permalink: /talkmap.html
 author_profile: true
 ---
 
-<p>This map is generated from a Jupyter Notebook file in <a href="https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb">talkmap.ipynb</a>, which mines the location fields in the .md files in _talks/.</p>
-<iframe src="/talkmap/map.html" height="700" width="850" style="border:none;"></iframe>
+{% include base_path %}
+
+<p>Places where I have given talks. Online talks are shown at the host institution. Click a marker for links to the talk page, event page and video. See also the <a href="{{ base_path }}/talks/">full list of talks</a>.</p>
+<iframe src="{{ base_path }}/talkmap/map.html" title="Map of talks" style="width:100%; height:700px; border:none;"></iframe>

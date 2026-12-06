@@ -5,11 +5,11 @@ permalink: /talks/
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
+{% include base_path %}
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
+<p>Places where I have given talks (online talks are shown at the host institution). Click a marker for the talk page, event page and video, where available.</p>
+<iframe src="{{ base_path }}/talkmap/map.html" title="Map of talks" style="width:100%; height:420px; border:none;" loading="lazy"></iframe>
+<p><a href="{{ base_path }}/talkmap.html">Open the map full-size</a></p>
 
 {% for post in site.talks reversed %}
   {% include archive-single-talk.html %}

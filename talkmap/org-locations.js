@@ -1,22 +1,11 @@
+---
+layout: null
+---
+{%- comment -%}Built by Jekyll from the lat/lon fields in _talks/*.md. Do not edit by hand.{%- endcomment -%}
 var addressPoints = [
-  [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
-  ],
-  [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.5074456,
-    -0.1277653
-  ],
-  [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536923,
-    -118.2427676
-  ],
-  [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7879363,
-    -122.4075201
-  ]
+{%- assign talks = site.talks | sort: "date" | reverse -%}
+{%- for t in talks -%}{%- if t.lat -%}
+{%- capture html -%}<b><a href="{{ t.url | relative_url }}" target="_top">{{ t.title }}</a></b><br>{% if t.venue_url %}<a href="{{ t.venue_url }}" target="_blank" rel="noopener">{{ t.venue }}</a>{% else %}{{ t.venue }}{% endif %}<br>{{ t.location }} &middot; {{ t.date | date: "%B %-d, %Y" }}{% if t.video_url %}<br><a href="{{ t.video_url }}" target="_blank" rel="noopener">&#9654; Video</a>{% endif %}{%- endcapture %}
+  [{{ html | jsonify }}, {{ t.lat }}, {{ t.lon }}],
+{%- endif -%}{%- endfor %}
 ];
