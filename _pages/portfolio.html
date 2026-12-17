@@ -1,14 +1,20 @@
 ---
 layout: archive
-title: "Portfolio"
-permalink: /portfolio/
+title: "Projects"
+permalink: /projects/
+redirect_from:
+  - /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
+<p>Software and other projects I develop alongside my research.</p>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
+{% assign projects = site.portfolio | sort: "date" | reverse %}
+<div class="grid__wrapper">
+{% for post in projects %}
+  {% include archive-single.html type="grid" %}
 {% endfor %}
-
+</div>
+<div style="clear: both;"></div>

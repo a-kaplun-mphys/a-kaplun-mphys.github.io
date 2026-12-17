@@ -3,4 +3,23 @@
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
+<!-- Keep the sidebar above the pinned footer (see _sass/layout/_sidebar.scss) -->
+<script>
+  (function () {
+    function setFooterHeight() {
+      var f = document.querySelector('.page__footer');
+      if (!f) return;
+      var pinned = getComputedStyle(f).position === 'fixed';
+      document.documentElement.style.setProperty('--footer-height', (pinned ? f.offsetHeight : 0) + 'px');
+    }
+    setFooterHeight();
+    window.addEventListener('load', setFooterHeight);
+    window.addEventListener('resize', setFooterHeight);
+    if (window.ResizeObserver) {
+      var f = document.querySelector('.page__footer');
+      if (f) new ResizeObserver(setFooterHeight).observe(f);
+    }
+  })();
+</script>
+
 <!-- end custom footer snippets -->
